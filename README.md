@@ -18,16 +18,7 @@ It bridges Adobe AIR with modern Android media frameworks (Media3 / ExoPlayer), 
 
 ---
 
-### 🌐 Streaming Support
-- HLS (.m3u8)
-- MPEG-DASH (.mpd)
-- Progressive MP4 streaming
-- Live streaming (HLS live)
-- RTSP (device dependent)
-
----
-
-### 🎮 Playback Controls
+## 🎮 Playback Controls
 - Play / Pause / Stop
 - Seek with frame-accurate seeking
 - Playback speed control (0.25x → 2.0x+)
@@ -38,7 +29,7 @@ It bridges Adobe AIR with modern Android media frameworks (Media3 / ExoPlayer), 
 
 ---
 
-### 🧩 Advanced Features
+## 🧩 Advanced Features
 - Picture-in-Picture (PiP) mode support
 - Fullscreen mode handling
 - Custom overlay UI support from ActionScript 3
@@ -48,62 +39,77 @@ It bridges Adobe AIR with modern Android media frameworks (Media3 / ExoPlayer), 
 
 ---
 
-### 💬 Subtitle Support
-- SRT (SubRip)
-- WebVTT (.vtt)
-- TTML / XML subtitles
-- SSA / ASS (basic support)
+## 📦 Supported Container Formats
+- MP4 (.mp4, .m4v)
+- Matroska (.mkv)
+- WebM (.webm)
+- MPEG-TS (.ts, .m2ts)
+- MPEG-PS (.mpg, .mpeg)
+- Ogg (.ogg, .opus)
+- FLV (.flv) *(limited support)*
+- 3GP (.3gp)
+- AAC raw streams (.aac, .adts)
+- MP3 (.mp3)
+- WAV (.wav)
+- FLAC (.flac)
 
 ---
 
-### 🔊 Audio Support
-- AAC / AAC-LC / HE-AAC
-- MP3
-- Opus
-- Vorbis
-- FLAC
-- PCM / WAV
-- AC3 / E-AC3 (device dependent)
-- DTS (device dependent)
-- TrueHD (limited support)
-
----
-
-### 🎥 Video Codec Support
-- H.264 / AVC (Baseline / Main / High Profile)
+## 🎥 Supported Video Codecs
+- H.264 / AVC
 - H.265 / HEVC
 - VP8
 - VP9
-- AV1 (Android 10+ / hardware dependent)
-- MPEG-2 (device dependent)
-- Dolby Vision (device dependent)
+- AV1 *(Android 10+ / hardware dependent)*
+- MPEG-2 *(device dependent)*
+- Dolby Vision *(device dependent)*
 - HDR10 / HDR10+
 
 ---
 
-### 📦 Container Formats
-- MP4 / M4V
-- MKV (Matroska)
-- WebM
-- MPEG-TS (.ts)
-- MPEG-PS
-- FLV (limited support)
-- OGG
-- AVI (device dependent)
-- MOV (device dependent)
+## 🔊 Supported Audio Codecs
+- AAC (LC / HE-AAC)
+- MP3
+- Opus
+- Vorbis
+- FLAC
+- PCM (WAV)
+- AC3 *(device dependent)*
+- E-AC3 (Dolby Digital Plus)
+- DTS *(limited / device dependent)*
+- TrueHD *(very limited support)*
+- ALAC *(device dependent)*
+- AMR-NB / AMR-WB
 
 ---
 
-### 🔐 DRM Support
-- Widevine DRM (L1 / L3)
-- ClearKey DRM
-- PlayReady (device dependent)
-
-Powered by Android MediaDrm system integration.
+## 🌐 Streaming Protocols
+- HLS (.m3u8)
+- MPEG-DASH (.mpd)
+- SmoothStreaming
+- Progressive HTTP streaming
+- RTSP *(device / version dependent)*
 
 ---
 
-### 📡 Event System
+## 🔐 DRM Support
+- Widevine DRM
+- PlayReady
+- ClearKey
+
+---
+
+## 💬 Subtitle Formats
+- SRT (SubRip)
+- WebVTT
+- TTML / XML
+- SSA / ASS *(partial support)*
+- CEA-608
+- CEA-708
+
+---
+
+## 📡 Event System
 - onReady
 - onPlay
 - onPause
@@ -117,14 +123,14 @@ Powered by Android MediaDrm system integration.
 
 ---
 
-### 🖥️ Rendering Modes
-- SurfaceView (high performance recommended)
-- TextureView (UI overlay support)
-- Secure Surface (DRM-protected playback)
+## 🖥️ Rendering Modes
+- SurfaceView *(recommended for performance)*
+- TextureView *(for UI overlays)*
+- Secure Surface *(DRM-protected playback)*
 
 ---
 
-### ⚙️ Performance
+## ⚙️ Performance
 - Hardware accelerated decoding (MediaCodec)
 - Low latency playback optimization
 - Adaptive buffer control
@@ -164,20 +170,6 @@ Some formats (DTS / TrueHD / Dolby Vision) are device-specific
 RTSP support varies across Android versions
 
 ASS/SSA subtitles may have partial rendering support
-
-
-
----
-
-🏗️ Built With
-
-Android Media3 (ExoPlayer)
-
-Kotlin / Java Native Development
-
-Adobe AIR Native Extension (ANE)
-
-ActionScript 3 Bridge Layer
 
 
 
